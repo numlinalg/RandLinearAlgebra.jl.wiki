@@ -45,3 +45,23 @@ The first incrementation of version 0.2.1 will be made when we have built the ba
 2. QR Solver
    - Submitted fore review Jan 11.
    - Revisions Complete Feb 1.
+
+## Version 0.2.2
+We will be able to increment when we have finished all the compressors.
+## Compressors
+1. CountSketch
+2. BlockFJLT
+3. CyclicSampling
+4. SamplingWithoutReplacement
+5. Sketch With Uniform entries
+6. AchlioptasSketch (Rademacher)
+
+## Version 0.2.3
+Here we implement CUR approaches for the Approximators
+1. LeverageScore
+2. Sketch and Pivot QR
+3. Sketch and Pivot LQ
+4. Pivot LQ
+5. Pivot QR
+6. Osinsky
+7. IterativeCUR
