@@ -48,7 +48,7 @@ The first incrementation of version 0.2.1 will be made when we have built the ba
 
 ## Version 0.2.2
 We will be able to increment when we have finished all the compressors.
-## Compressors
+### Compressors
 1. CountSketch
 2. BlockFJLT
 3. CyclicSampling
@@ -58,6 +58,7 @@ We will be able to increment when we have finished all the compressors.
 
 ## Version 0.2.3
 Here we implement CUR approaches for the Approximators
+### Approximators
 1. LeverageScore
 2. Sketch and Pivot QR
 3. Sketch and Pivot LQ
@@ -65,3 +66,6 @@ Here we implement CUR approaches for the Approximators
 5. Pivot QR
 6. Osinsky
 7. IterativeCUR
+
+## Version 0.2.4
+Here we focus on SubSolverrs
