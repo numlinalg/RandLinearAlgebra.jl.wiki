@@ -15,6 +15,9 @@ The first incrementation of version 0.2.1 will be made when we have built the ba
 1. Random RangeFinder (Randomized QR)
    - Submitted for review Jan 11.
    - Revisions complete Feb 1.
+2. Randomized SVD
+   - Submitted for review Jan 18.
+   - Revisions complete Feb 8.
 
 ### Compressors
 1. Sparse Sign 
@@ -68,4 +71,30 @@ Here we implement CUR approaches for the Approximators
 7. IterativeCUR
 
 ## Version 0.2.4
-Here we focus on SubSolverrs
+Here we focus on SubSolvers
+### SubSolvers
+1. LU Solver
+2. Cholesky Solver
+3. LSQR
+4. LSMR
+5. CG
+6. BICGSTAB
+7. GMRES
+
+## Version 0.2.5
+Next we focus on the Non Projection Based Solvers
+### Solvers
+1. Iterative Hessian Sketch
+2. Preconditioned Krylov (LSRN and Blendenpik)
+3. FOSSILS
+4. Sketch and Solve
+5. Randomized LU
+6. Balabanov and Grigori Randomized Krylov
+7. Nakatsukasa and Tropp Randomized GMRES
+
+## Version 0.2.6
+We next move to Nystrom Approximators.
+### Approximators
+1. RPCholesky
+2. Uniform Column Selection
+3. 
