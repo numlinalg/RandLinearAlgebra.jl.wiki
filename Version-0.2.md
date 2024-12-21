@@ -1,55 +1,105 @@
 The following lays out the development plan for version 0.2. To help manage workload we will have the following point system where any individual will not be doing any more than 4 points of work in a week. First for revisions the points are as follows:
 
-
+| Point | Description|
+|-------|------------|
+| 2| A PR whose main file more than 2 data structures|
+| 1| A PR whose main file has 2 data structures or 2nd revision of 2 point PR|
+|0.5| A 2nd revision of a 1 point PR or 3rd revision of 2 point PR or Small abstract type PR|
+|0.25| A 3rd Revision of a 1 point PR or 4th revision of 2 point PR|
 
 ## Version 0.2.1
 The first incrementation of version 0.2.1 will be made when we have built the basics of what is currently in version 0.1. Specifically, we will have built:
 
 ### Solvers
 1. Row_Projection(Kaczmarz Solver)
-   - Submitted for review Jan 4.
-   - Revisions complete Jan 25.
 2. Col_Projection (Coordinate Descent)
-   - Submitted for review Jan 11.
-   - Revisions complete Feb 8.
 
 ### Approximators
 1. Random RangeFinder (Randomized QR)
-   - Submitted for review Jan 11.
-   - Revisions complete Feb 1.
 2. Randomized SVD
-   - Submitted for review Feb 15.
-   - Revisions complete March 8.
 
 ### Compressors
 1. Sparse Sign 
-   - Submitted for review Jan 4.
-   - Revisions complete Jan 25.
 2. Gaussian
-   - Submitted for review Jan 11.
-   - Revisions Complete Feb 15.
 3. SRHT
-   - Submitted for review Jan 18.
-   - Revisions Complete Feb 15.
 4. FJLT
-   - Submitted for review Jan 25.
-   - Revisions Complete Feb 22.
 
 ### Loggers
 1. Basic Logger
-   - Submitted for review Jan 4.
-   - Revisions Complete Feb 1.
 2. MA Logger 
-   - Submitted for review Feb 8. 
-   - Revisions complete March 1.
 
 ### SubSolvers
 1. LQ Solver
-   - Submitted for review Jan 4.
-   - Revisions Complete Jan 25.
 2. QR Solver
-   - Submitted fore review Jan 18.
-   - Revisions Complete Feb 15.
+
+### Schedule for Version 0.2.1
+- Week of Jan 5th:
+  - PRs to be reviewed (2):
+    - Compressors (.5)
+    - Approximators (.5)
+    - Solvers (.5)
+    - RLinearAlgebra (.5)
+- Week of Jan 12th:
+  - PRs to be reviewed (2):
+    - Compressors (.25)
+    - Approximators (.25)
+    - Solvers (.25)
+    - RLinearAlgebra (.25)
+    - SparseSign (1)
+- Week of Jan 19th:
+  - PRs to be reviewed (2.5):
+    - SparseSign (.5)
+    - Loggers (.5)
+    - SubSolvers (.5)
+    - BasicLogger (1)
+- Week of Jan 26th:
+  - PRs to be reviewed (3.25):
+    - SparseSign (.25)
+    - Loggers (.25)
+    - SubSolvers (.25)
+    - BasicLogger (.5)
+    - LQSolver (1)
+    - QRSolver (1)
+- Week of Feb 1st:
+  - PRs to be reviewed (2.25):
+    - BasicLogger (.25)
+    - LQSolver (.5)
+    - QRSolver (.5)
+    - Gaussian (1)
+- Week of Feb 8th:
+  - PRs to be reviewed (4):
+    - LQSolver (.25)
+    - QRSolver (.25)
+    - Gaussian (1)
+    - KaczmarzSolver (2)
+- Week of Feb 15th:
+  - PRs to be reviewed (3.5):
+    - Gaussian (.5)
+    - KaczmarzSolver (1)
+    - RandRangeFinder (2)
+- Week of Feb 22nd:
+  - PRs to be reviewed (3.5):
+   - Gaussian (.25)
+   - KaczmarzSolver (.5)
+   - RandRangeFinder (1)
+   - CoordinateDescent (2)
+- Week of March 1st:
+  - PRs to be reviewed (3.75):
+   - KaczmarzSolver (.25)
+   - RandRangeFinder (.5)
+   - CoordinateDescent (1)
+   - RandSVD (1)
+- Week of March 8th:
+  - PRs to be reviewed (1.25):
+    - RandRangeFinder (.25)
+    - CoordinateDescent (.5)
+    - RandSVD (.5)
+- Week of March 15th:
+  - PRs to be reviewed (0.5):
+    - CoordinateDescent (.25)
+    - RandSVD (.25)
+
+**Version 0.2.1 Completed by March 22nd**
 
 ## Version 0.2.2
 We will be able to increment when we have finished all the compressors.
