@@ -79,27 +79,27 @@ The first incrementation of version 0.2.1 will be made when we have built the ba
     - RandRangeFinder (2)
 - Week of Feb 22nd:
   - PRs to be reviewed (3.5):
-   - Gaussian (.25)
-   - KaczmarzSolver (.5)
-   - RandRangeFinder (1)
-   - CoordinateDescent (2)
-- Week of March 1st:
+    - Gaussian (.25)
+    - KaczmarzSolver (.5)
+    - RandRangeFinder (1)
+    - CoordinateDescent (2)
+- Week of March 2nd:
   - PRs to be reviewed (3.75):
-   - KaczmarzSolver (.25)
-   - RandRangeFinder (.5)
-   - CoordinateDescent (1)
-   - RandSVD (1)
-- Week of March 8th:
+    - KaczmarzSolver (.25)
+    - RandRangeFinder (.5)
+    - CoordinateDescent (1)
+    - RandSVD (1)
+- Week of March 9th:
   - PRs to be reviewed (1.25):
     - RandRangeFinder (.25)
     - CoordinateDescent (.5)
     - RandSVD (.5)
-- Week of March 15th:
+- Week of March 16th:
   - PRs to be reviewed (0.5):
     - CoordinateDescent (.25)
     - RandSVD (.25)
 
-**Version 0.2.1 Completed by March 22nd**
+**Version 0.2.1 Completed by March 23nd**
 
 ## Version 0.2.2
 We will be able to increment when we have finished all the compressors.
@@ -111,16 +111,106 @@ We will be able to increment when we have finished all the compressors.
 5. Sketch With Uniform entries
 6. AchlioptasSketch (Rademacher)
 
+### Schedule for Version 0.2.1
+- Week of March 16th:
+  - PRs to be reviewed (2):
+    - CountSketch (1)
+    - Achloptas Sketch (1)
+
+- Week of March 23rd:
+  - PRs to be reviewed (3):
+    - CountSketch (.5)
+    - Achloptas Sketch (.5)
+    - BlockFJLT (1)
+    - CyclicSampling (1)
+
+- Week of March 30th:
+  - PRs to be reviewed (3.5):
+    - CountSketch (.25)
+    - Achloptas Sketch (.25)
+    - BlockFJLT (.5)
+    - CyclicSampling (.5)
+    - Sampling With Replacement (2)
+
+- Week of April 6th:
+  - PRs to be reviewed (2.5):
+    - BlockFJLT (.25)
+    - CyclicSampling (.25)
+    - Sampling With Replacement (1)
+    - Sketch with Uniform entries (1)
+
+- Week of April 13th:
+  - PRs to be reviewed (1):
+    - Sampling With Replacement (.5)
+    - Sketch with Uniform entries (.5)
+
+- Week of April 20th:
+  - PRs to be reviewed (.5):
+    - Sampling With Replacement (.25)
+    - Sketch with Uniform entries (.25)
+
+**Version 0.2.2 Completed by April 26th**
+
 ## Version 0.2.3
 Here we implement CUR approaches for the Approximators
 ### Approximators
 1. LeverageScore
 2. Sketch and Pivot QR
-3. Sketch and Pivot LQ
-4. Pivot LQ
+3. Sketch and Pivot LU
+4. Pivot LU
 5. Pivot QR
 6. Osinsky
 7. IterativeCUR
+8. Outer CUR technique
+
+- Week of April 13th:
+  - PRs to be reviewed (2):
+    - Outer CUR Method (2)
+
+- Week of April 20th:
+  - PRs to be reviewed (3):
+    - Outer CUR Method (1)
+    - Pivot QR (1)
+    - Pivot LU (1)
+
+- Week of April 27th:
+  - PRs to be reviewed (3.5):
+    - Outer CUR Method (.5)
+    - Pivot QR (.5)
+    - Pivot LU (.5)
+    - Sketch and Pivot QR (1)
+    - Sketch and Pivot LU (1)
+
+- Week of May 4th:
+  - PRs to be reviewed (1.75):
+    - Outer CUR Method (.25)
+    - Pivot QR (.25)
+    - Pivot LU (.25)
+    - Sketch and Pivot QR (.5)
+    - Sketch and Pivot LU (.5)
+ 
+- Week of May 11th:
+  - PRs to be reviewed (3.5):
+    - Sketch and Pivot QR (.25)
+    - Sketch and Pivot LU (.25)
+    - Osinsky (1)
+    - IterativeCUR (2)
+
+- Week of May 18th:
+  - PRs to be reviewed (1.5):
+    - Osinsky (.5)
+    - IterativeCUR (1)
+
+- Week of May 25th:
+  - PRs to be reviewed (.75):
+    - Osinsky (.25)
+    - IterativeCUR (.5)
+
+- Week of Jun 1st:
+  - PRs to be reviewed (.25):
+    - Iterative CUR (.25)
+
+**Version 0.2.3 Completed by June 8th**
 
 ## Version 0.2.4
 Here we focus on SubSolvers
@@ -133,6 +223,51 @@ Here we focus on SubSolvers
 6. BICGSTAB
 7. GMRES
 
+- Week of May 18th:
+  - PRs to be reviewed (2):
+    - LU Solver (1)
+    - LSQR (1)
+
+- Week of May 25th:
+  - PRs to be reviewed (2):
+    - LU Solver (.5)
+    - LSQR (.5)
+    - Cholesky (1)
+
+- Week of Jun 1st:
+  - PRs to be reviewed (2):
+    - LU Solver (.25)
+    - LSQR (.25)
+    - Cholesky (.5)
+    - LSMR (1)
+
+- Week of Jun 8th:
+  - PRs to be reviewed (2.75):
+    - Cholesky (.25)
+    - LSMR (.5)
+    - CG (1)
+    - BICGSTAB (1)
+
+- Week of Jun 15th:
+  - PRs to be reviewed (2.25):
+    - LSMR (.25)
+    - CG (.5)
+    - BICGSTAB (.5)
+    - GMRES (1)
+
+- Week of Jun 22nd:
+  - PRs to be reviewed (1):
+    - CG (.25)
+    - BICGSTAB (.25)
+    - GMRES (.5)
+
+- Week of Jun 29th:
+  - PRs to be reviewed (.25):
+    - GMRES (.25)
+
+**Version 0.2.4 Completed by July 6th**
+
+
 ## Version 0.2.5
 Next we focus on the Non Projection Based Solvers
 ### Solvers
@@ -140,13 +275,81 @@ Next we focus on the Non Projection Based Solvers
 2. Preconditioned Krylov (LSRN and Blendenpik)
 3. FOSSILS
 4. Sketch and Solve
-5. Randomized LU
-6. Balabanov and Grigori Randomized Krylov
-7. Nakatsukasa and Tropp Randomized GMRES
+5. Balabanov and Grigori Randomized Krylov
+6. Nakatsukasa and Tropp Randomized GMRES
+
+- Week of Jun 22nd:
+  - PRs to be reviewed (2):
+    - Iterative Hessian Sketch (1)
+    - Sketch and Solve (1)
+
+- Week of Jun 29th:
+  - PRs to be reviewed (2):
+    - Iterative Hessian Sketch (.5)
+    - Sketch and Solve (.5)
+    - Fossils (1)
+
+- Week of Jul 6th:
+  - PRs to be reviewed (3):
+    - Iterative Hessian Sketch (.25)
+    - Sketch and Solve (.25)
+    - Fossils (.5)
+    - Preconditioned Krylov (2)
+
+- Week of Jul 13th:
+  - PRs to be reviewed (2.25):
+    - Fossils (.25)
+    - Preconditioned Krylov (1)
+    - B and G Krylov (1)
+    
+- Week of Jul 20th:
+  - PRs to be reviewed (2):
+    - Preconditioned Krylov (.5)
+    - B and G Krylov (.5)
+    - J and N Krylov (1)
+
+- Week of Jul 27th:
+  - PRs to be reviewed (1):
+    - Preconditioned Krylov (.25)
+    - B and G Krylov (.25)
+    - J and N Krylov (.5)
+
+- Week of Aug 3rd:
+  - PRs to be reviewed (.25):
+    - J and N Krylov (.25)
+
+**Version 0.2.5 Completed by August 10th**
 
 ## Version 0.2.6
 We next move to Nystrom Approximators.
 ### Approximators
 1. RPCholesky
 2. Uniform Column Selection
-3. 
+3. Nystrom Outer Method
+
+- Week of Jul 27th:
+  - PRs to be reviewed (2):
+    - Nystrom Outer Method (2)
+
+- Week of Aug 3rd:
+  - PRs to be reviewed (2):
+    - Nystrom Outer Method (1)
+    - RPCholesky (1)
+
+- Week of Aug 10th:
+  - PRs to be reviewed (2):
+    - Nystrom Outer Method (.5)
+    - RPCholesky (.5)
+    - Uniform Selection (1)
+
+- Week of Aug 17th:
+  - PRs to be reviewed (1):
+    - Nystrom Outer Method (.25)
+    - RPCholesky (.25)
+    - Uniform Selection (.5)
+
+- Week of Aug 24th:
+  - PRs to be reviewed (.25):
+    - Uniform Selection (.25)
+
+**Version 0.2.6 Completed by August 31st**
