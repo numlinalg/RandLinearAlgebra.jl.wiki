@@ -7,6 +7,9 @@ The following lays out the development plan for version 0.2. To help manage work
 |0.5| A 2nd revision of a 1 point PR or 3rd revision of 2 point PR or Small abstract type PR|
 |0.25| A 3rd Revision of a 1 point PR or 4th revision of 2 point PR|
 
+Beyond the first increment each subsequent increment will focus on implementing all similar techniques at once to make the review process more consistent and efficient. The goal of these implementations, should result in the library approximately subsuming most of the core functionality of version 0.1 by version 0.2.2.
+
+
 ## Version 0.2.1
 The first incrementation of version 0.2.1 will be made when we have built the basics of what is currently in version 0.1. Specifically, we will have built:
 
@@ -152,7 +155,7 @@ We will be able to increment when we have finished all the compressors.
 **Version 0.2.2 Completed by April 26th**
 
 ## Version 0.2.3
-Here we implement CUR approaches for the Approximators
+In version 0.2.3, we will fill out the CUR techniques in the approximators. This will require that we first create a general abstract CUR type. We then will iterative and single pass implementation of these methods. The user will be able to choose a column selection, row selection, pseudo inverse, refinement technique, and error technique. 
 ### Approximators
 1. LeverageScore
 2. Sketch and Pivot QR
@@ -213,7 +216,8 @@ Here we implement CUR approaches for the Approximators
 **Version 0.2.3 Completed by June 8th**
 
 ## Version 0.2.4
-Here we focus on SubSolvers
+
+Version 0.2.4 will focus on adding additional SubSolver techniques to the code base. These can be called by the row and block solver techniques. Each solver should have an implmentation that over-writes ldiv! from the LinearAlgebra library.
 ### SubSolvers
 1. LU Solver
 2. Cholesky Solver
@@ -269,12 +273,13 @@ Here we focus on SubSolvers
 
 
 ## Version 0.2.5
-Next we focus on the Non Projection Based Solvers
+With the completion of the version 0.2.1, we will have implementations of the row and column projection methods. In version 0.2.5 we will expand the method available in the library for solving linear systems. These will follow a similar implementation pattern to the row and column projection methods of version 0.2.1.
+
 ### Solvers
 1. Iterative Hessian Sketch
 2. Preconditioned Krylov (LSRN and Blendenpik)
 3. FOSSILS
-4. Sketch and Solve
+4. Sketch and Solve (Row Sketch and solve the sketched problem) 
 5. Balabanov and Grigori Randomized Krylov
 6. Nakatsukasa and Tropp Randomized GMRES
 
@@ -321,7 +326,8 @@ Next we focus on the Non Projection Based Solvers
 **Version 0.2.5 Completed by August 10th**
 
 ## Version 0.2.6
-We next move to Nystrom Approximators.
+The final main set of implementations for version 0.2.6 will be the Nystrom approximations. The techniques that need to be implemented for this portion include RPCholesky, as well as others, but more research needs to be done to make a final determination of the overall techniques. The implementation design should be similar to that of the CUR techniques in version 0.2.3.
+
 ### Approximators
 1. RPCholesky
 2. Uniform Column Selection
