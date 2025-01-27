@@ -1,1 +1,1 @@
-Welcome to the RLinearAlgebra.jl wiki!
+Welcome to the RLinearAlgebra.jl wiki! We are currently working on version 0.2. For a list of features and development timeline for this version please checkout the version 0.2 tab on the right!
