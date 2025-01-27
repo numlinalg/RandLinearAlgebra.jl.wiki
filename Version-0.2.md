@@ -36,73 +36,22 @@ The first incrementation of version 0.2.1 will be made when we have built the ba
 2. QR Solver
 
 ### Schedule for Version 0.2.1
-- Week of Jan 5th:
-  - PRs to be reviewed (2):
-    - Compressors (.5)
-    - Approximators (.5)
-    - Solvers (.5)
-    - RLinearAlgebra (.5)
-- Week of Jan 12th:
-  - PRs to be reviewed (2):
-    - Compressors (.25)
-    - Approximators (.25)
-    - Solvers (.25)
-    - RLinearAlgebra (.25)
-    - SparseSign (1)
-- Week of Jan 19th:
-  - PRs to be reviewed (2.5):
-    - SparseSign (.5)
-    - Loggers (.5)
-    - SubSolvers (.5)
-    - BasicLogger (1)
-- Week of Jan 26th:
-  - PRs to be reviewed (3.25):
-    - SparseSign (.25)
-    - Loggers (.25)
-    - SubSolvers (.25)
-    - BasicLogger (.5)
-    - LQSolver (1)
-    - QRSolver (1)
-- Week of Feb 1st:
-  - PRs to be reviewed (2.25):
-    - BasicLogger (.25)
-    - LQSolver (.5)
-    - QRSolver (.5)
-    - Gaussian (1)
-- Week of Feb 8th:
-  - PRs to be reviewed (4):
-    - LQSolver (.25)
-    - QRSolver (.25)
-    - Gaussian (1)
-    - KaczmarzSolver (2)
-- Week of Feb 15th:
-  - PRs to be reviewed (3.5):
-    - Gaussian (.5)
-    - KaczmarzSolver (1)
-    - RandRangeFinder (2)
-- Week of Feb 22nd:
-  - PRs to be reviewed (3.5):
-    - Gaussian (.25)
-    - KaczmarzSolver (.5)
-    - RandRangeFinder (1)
-    - CoordinateDescent (2)
-- Week of March 2nd:
-  - PRs to be reviewed (3.75):
-    - KaczmarzSolver (.25)
-    - RandRangeFinder (.5)
-    - CoordinateDescent (1)
-    - RandSVD (1)
-- Week of March 9th:
-  - PRs to be reviewed (1.25):
-    - RandRangeFinder (.25)
-    - CoordinateDescent (.5)
-    - RandSVD (.5)
-- Week of March 16th:
-  - PRs to be reviewed (0.5):
-    - CoordinateDescent (.25)
-    - RandSVD (.25)
+|Week|Tasks completed| PRs Reviewed|
+|----|---------------|-------------|
+|Feb 3| 1. Abstract Types <br> 2. Design Description| None|
+|Feb 10| 1. Sparse Sign Compressor| 1. Compressors (.5) <br> 2. Approximators (.5) <br> 3. Solvers (.5) <br> 4. RLinearAlgebra (.5) |
+|Feb 17| 1. Basic Logger <br> 2. Revisions | 1. SubSolvers (.5) <br> 2. Loggers (.5) <br> 3. SparseSign (2)|
+|Feb 24| 1. LQSubSolver <br> 2. Revisions | 1. SpareSign (1) <br> 2. BasicLogger (1)|
+|Mar 3| 1. KaczmarzSolver <br> 2. Revisions | 1. SparseSign (.5) <br> 2. BasicLogger (.5) <br> 3. LQSubSolver (1)|
+|Mar 10| 1. QRSubSolver <br> 2. GaussianCompressor <br> 3. Revisions| 1. KaczmarzSolver (2) <br> 2. LQSubSolver (1) |
+|Mar 17| 1. CoordinateDescentSolver <br> 2. RangeFinder | 1. KaczmarzSolver (1) <br> 2. QRSubSolver (1) <br> 3. GaussianCompresssor (1)<br> 4. LQSubSolver (.5)|
+| Mar 24| 1. MALogger <br> 2. Revisions| 1. KaczmarzSolver (.5) <br> 2. QRSubSolver (.5) <br> 3. GaussianCompresssor (.5) <br> 4. CoordinateDescentSolver (2) <br> 5. RangeFinder (2) |
+|Mar 31| 1. RandomizedSVD <br> 2. Revisions| 1. CoordinateDescentSolver (1) <br> 2. RangeFinder (1) <br> 3. MALogger (1) <br> |
+|April 7| 1. Revisions| 1. RandomizedSVD (1) <br> 2. CoordinateDescentSolver(.5) <br> 3. RangeFinder (.5) <br> 4. MALogger (.5)|
+|April 14| 1. Revisions | 1. RandomizedSVD (.5)|
 
-**Version 0.2.1 Completed by March 23nd**
+
+**Version 0.2.1 Completed by April 21nd**
 
 ## Version 0.2.2
 We will be able to increment when we have finished all the compressors.
@@ -113,46 +62,19 @@ We will be able to increment when we have finished all the compressors.
 4. SamplingWithoutReplacement
 5. Sketch With Uniform entries
 6. AchlioptasSketch (Rademacher)
+7. BlockSRHT
 
-### Schedule for Version 0.2.1
-- Week of March 16th:
-  - PRs to be reviewed (2):
-    - CountSketch (1)
-    - Achloptas Sketch (1)
+|Week|Tasks completed| PRs Reviewed|
+|----|---------------|-------------|
+|April 21| 1. Sketch With Uniform entries <br> 2. BlockFJLT<br> 3. Revisions| None|
+|April 28| 1. CyclicSampling <br> 2. SamplingWithoutReplacement <br> 3. Revisions| 1. Sketch With Uniform entries (1) <br> 2. BlockFJLT (1)|
+|May 5| 1. AchlioptasSketch <br> 2. FJLT<br> 3. Revisions|  1. Sketch With Uniform entries (.5) <br> 2. BlockFJLT (.5) <br> 3. CyclicSampling (1) <br> 4. SamplingWithoutReplacement (1)|
+|May 12| 1. CyclicSampling <br> 2. CountSketch<br> 3. Revisions |1. CyclicSampling (.5) <br> 2. SamplingWithoutReplacement (.5) <br> 3. AchlioptasSketch (1) <br> 4. FJLT (1)|
+|May 12| 1. SRHT <br> 2. Revisions| 1. AchlioptasSketch (.5) <br> 2.  FJLT (.5) <br> 3. CyclicSampling (1) <br> 4. CountSketch (1)|
+|May 19| Revisions| 1. CyclicSampling (.5) <br> 2. CountSketch (.5) <br> 3. SRHT (1)|
+|May 27| Revisions| 1. SRHT (.5)|
 
-- Week of March 23rd:
-  - PRs to be reviewed (3):
-    - CountSketch (.5)
-    - Achloptas Sketch (.5)
-    - BlockFJLT (1)
-    - CyclicSampling (1)
-
-- Week of March 30th:
-  - PRs to be reviewed (3.5):
-    - CountSketch (.25)
-    - Achloptas Sketch (.25)
-    - BlockFJLT (.5)
-    - CyclicSampling (.5)
-    - Sampling With Replacement (2)
-
-- Week of April 6th:
-  - PRs to be reviewed (2.5):
-    - BlockFJLT (.25)
-    - CyclicSampling (.25)
-    - Sampling With Replacement (1)
-    - Sketch with Uniform entries (1)
-
-- Week of April 13th:
-  - PRs to be reviewed (1):
-    - Sampling With Replacement (.5)
-    - Sketch with Uniform entries (.5)
-
-- Week of April 20th:
-  - PRs to be reviewed (.5):
-    - Sampling With Replacement (.25)
-    - Sketch with Uniform entries (.25)
-
-**Version 0.2.2 Completed by April 26th**
+**Version 0.2.2 Completed by May 27th**
 
 ## Version 0.2.3
 In version 0.2.3, we will fill out the CUR techniques in the approximators. This will require that we first create a general abstract CUR type. We then will iterative and single pass implementation of these methods. The user will be able to choose a column selection, row selection, pseudo inverse, refinement technique, and error technique. 
