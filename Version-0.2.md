@@ -221,11 +221,12 @@ Version 0.2.4 will focus on adding additional SubSolver techniques to the code b
 ### SubSolvers
 1. LU Solver
 2. Cholesky Solver
-3. LSQR
-4. LSMR
-5. CG
-6. BICGSTAB
-7. GMRES
+3. Randomized Cholesky Solver
+4. LSQR
+5. LSMR
+6. CG
+7. BICGSTAB
+8. GMRES
 
 - Week of May 18th:
   - PRs to be reviewed (2):
