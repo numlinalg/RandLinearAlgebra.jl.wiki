@@ -13,27 +13,9 @@ Beyond the first increment each subsequent increment will focus on implementing 
 ## Version 0.2.1
 The first incrementation of version 0.2.1 will be made when we have built the basics of what is currently in version 0.1. Specifically, we will have built:
 
-### Solvers
-1. Row_Projection(Kaczmarz Solver)
-2. Col_Projection (Coordinate Descent)
-
-### Approximators
-1. Random RangeFinder (Randomized QR)
-2. Randomized SVD
-
-### Compressors
-1. Sparse Sign 
-2. Gaussian
-3. SRHT
-4. FJLT
-
-### Loggers
-1. Basic Logger
-2. MA Logger 
-
-### SubSolvers
-1. LQ Solver
-2. QR Solver
+| **Solvers**| **Approximators**| **Compressors**| **Loggers**| **SubSolvers**|
+|------------|------------------|----------------|------------|---------------|
+| 1. Row_Projection(Kaczmarz Solver) <br> 2. Col_Projection (Coordinate Descent) | 1. Random RangeFinder (Randomized QR) <br>2. Randomized SVD | 1. Sparse Sign <br> 2. Gaussian | 1. Basic Logger <br> 2. MA Logger | 1. LQ Solver<br>2. QR Solver |
 
 ### Schedule for Version 0.2.1
 |Week|Tasks completed| PRs Reviewed|
