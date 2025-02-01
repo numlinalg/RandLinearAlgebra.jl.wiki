@@ -141,10 +141,11 @@ The final main set of implementations for version 0.2.6 will be the Nystrom appr
 ### Approximators
 1. RPCholesky
 2. Uniform Column Selection
-|Week|Tasks completed| PRs Reviewed|
-|----|---------------|-------------|
-|Dec 1| 1.Nystrom Structure| None|
-|Dec 8| 1. RPCholesky| 1. Nystrom (2)|
+
+|Week|Tasks completed| PRs Reviewed|  
+|----|---------------|-------------|  
+|Dec 1| 1.Nystrom Structure| None|  
+|Dec 8| 1. RPCholesky| 1. Nystrom (2)|. 
 |Dec 15| 1. Uniform Column Selection| 1. Nystrom (1) <br> 2. RPCholesky (1)|
 |Dec 22| Revisions| 1. Nystrom (.5) <br> 2. RPCholesky (.5) <br> 3. Uniform Selection (1)|
 |Dec 29| Revisions| 1. Uniform Selection (.5)|
