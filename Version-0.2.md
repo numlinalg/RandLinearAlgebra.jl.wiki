@@ -54,7 +54,8 @@ We will be able to increment when we have finished all the compressors.
 |May 12| 1. CyclicSampling <br> 2. CountSketch<br> 3. Revisions |1. CyclicSampling (.5) <br> 2. SamplingWithoutReplacement (.5) <br> 3. AchlioptasSketch (1) <br> 4. FJLT (1)|
 |May 12| 1. SRHT <br> 2. Revisions| 1. AchlioptasSketch (.5) <br> 2.  FJLT (.5) <br> 3. CyclicSampling (1) <br> 4. CountSketch (1)|
 |May 19| Revisions| 1. CyclicSampling (.5) <br> 2. CountSketch (.5) <br> 3. SRHT (1)|
-|May 27| Revisions| 1. SRHT (.5)|
+|May 26| Revisions| 1. SRHT (.5)|
+|June 2| Revisions| Extra Week for Overages|
 
 **Version 0.2.2 Completed by May 27th**
 
@@ -62,62 +63,26 @@ We will be able to increment when we have finished all the compressors.
 In version 0.2.3, we will fill out the CUR techniques in the approximators. This will require that we first create a general abstract CUR type. We then will iterative and single pass implementation of these methods. The user will be able to choose a column selection, row selection, pseudo inverse, refinement technique, and error technique. 
 ### Approximators
 1. LeverageScore
-2. Sketch and Pivot QR
-3. Sketch and Pivot LU
-4. Pivot LU
-5. Pivot QR
-6. Osinsky
-7. IterativeCUR
-8. Outer CUR technique
+2. Approximate LeverageScore
+3. Sketch and Pivot QR
+4. Sketch and Pivot LU
+5. Pivot LU
+6. Pivot QR
+7. Osinsky
+8. IterativeCUR
 
-- Week of April 13th:
-  - PRs to be reviewed (2):
-    - Outer CUR Method (2)
-
-- Week of April 20th:
-  - PRs to be reviewed (3):
-    - Outer CUR Method (1)
-    - Pivot QR (1)
-    - Pivot LU (1)
-
-- Week of April 27th:
-  - PRs to be reviewed (3.5):
-    - Outer CUR Method (.5)
-    - Pivot QR (.5)
-    - Pivot LU (.5)
-    - Sketch and Pivot QR (1)
-    - Sketch and Pivot LU (1)
-
-- Week of May 4th:
-  - PRs to be reviewed (1.75):
-    - Outer CUR Method (.25)
-    - Pivot QR (.25)
-    - Pivot LU (.25)
-    - Sketch and Pivot QR (.5)
-    - Sketch and Pivot LU (.5)
- 
-- Week of May 11th:
-  - PRs to be reviewed (3.5):
-    - Sketch and Pivot QR (.25)
-    - Sketch and Pivot LU (.25)
-    - Osinsky (1)
-    - IterativeCUR (2)
-
-- Week of May 18th:
-  - PRs to be reviewed (1.5):
-    - Osinsky (.5)
-    - IterativeCUR (1)
-
-- Week of May 25th:
-  - PRs to be reviewed (.75):
-    - Osinsky (.25)
-    - IterativeCUR (.5)
-
-- Week of Jun 1st:
-  - PRs to be reviewed (.25):
-    - Iterative CUR (.25)
-
-**Version 0.2.3 Completed by June 8th**
+|Week|Tasks completed| PRs Reviewed|
+|----|---------------|-------------|
+|June 9| 1. CUR Structure| None|
+|June 16| 1. Pivoted LU <br> 2. Pivoted QR | 1. CUR Structure (2)|
+|June 23| 1. LeverageScore <br> 2. Approximate LeverageScore| 1. CUR Structure (1) <br> 2. Pivoted LU (1) <br> 3. Pivoted QR (1)|
+|June 30| Revisions |  1. CUR Structure (.5) <br> 2. Pivoted LU (.5) <br> 3. Pivoted QR (.5) <br> 4. LeverageScore (1) <br> 5. Approximate LeverageScore (1)|
+|July 6| 1. IterativeCUR structure| 1. LeverageScore (.5) <br> 2. Approximate LeverageScore (.5)|
+|July 13| 1. Sketch and Pivot LU <br> 2. Sketch and Pivot QR| 1. IterativeCUR structure (2)|
+|July 20| 1. Osinsky selection| 1. IterativeCUR structure (1) <br>  2. Sketch and Pivot LU (1) <br> 3. Sketch and Pivot QR (1)|
+|July 27| Revisions| 1. IterativeCUR structure (.5) <br>  2. Sketch and Pivot LU (.5) <br> 3. Sketch and Pivot QR (.5)|
+|August 4| Revisions| Week to catch up|
+**Version 0.2.3 Completed by August 4th**
 
 ## Version 0.2.4
 
@@ -132,49 +97,16 @@ Version 0.2.4 will focus on adding additional SubSolver techniques to the code b
 7. BICGSTAB
 8. GMRES
 
-- Week of May 18th:
-  - PRs to be reviewed (2):
-    - LU Solver (1)
-    - LSQR (1)
+|Week|Tasks completed| PRs Reviewed|
+|----|---------------|-------------|
+|Aug 11| 1. LU Solver <br> 2. Cholesky Solver| None|
+|Aug 18| 1. Randomized Cholesky <br> 2. CG| 1. LU Solver (1) <br> 2. Cholesky Solver (1)|
+|Aug 25| 1. LSQR <br> 2. LSMR | 1. LU Solver (.5) <br> 2. Cholesky Solver (.5) <br> 3. Randomized Cholesky (1) <br> 4. CG (1)|
+|Sep 1| 1. BICGSTAB <br> 2. GMRES| 1. Randomized Cholesky (.5) <br> 2. CG (.5) <br> 3. LSQR (1) <br> 4. LSMR (1)|
+|Sep 8| Revisions| 1. LSQR (.5) <br> 2. LSMR (.5) <br> 3. BICGSTAB (1) <br> 4. GMRES (1)|
+|Sep 15| Revisions|1. BICGSTAB (1) <br> 2. GMRES (1)|
 
-- Week of May 25th:
-  - PRs to be reviewed (2):
-    - LU Solver (.5)
-    - LSQR (.5)
-    - Cholesky (1)
-
-- Week of Jun 1st:
-  - PRs to be reviewed (2):
-    - LU Solver (.25)
-    - LSQR (.25)
-    - Cholesky (.5)
-    - LSMR (1)
-
-- Week of Jun 8th:
-  - PRs to be reviewed (2.75):
-    - Cholesky (.25)
-    - LSMR (.5)
-    - CG (1)
-    - BICGSTAB (1)
-
-- Week of Jun 15th:
-  - PRs to be reviewed (2.25):
-    - LSMR (.25)
-    - CG (.5)
-    - BICGSTAB (.5)
-    - GMRES (1)
-
-- Week of Jun 22nd:
-  - PRs to be reviewed (1):
-    - CG (.25)
-    - BICGSTAB (.25)
-    - GMRES (.5)
-
-- Week of Jun 29th:
-  - PRs to be reviewed (.25):
-    - GMRES (.25)
-
-**Version 0.2.4 Completed by July 6th**
+**Version 0.2.4 Completed by Sep 15th**
 
 
 ## Version 0.2.5
