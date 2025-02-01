@@ -2,10 +2,9 @@ The following lays out the development plan for version 0.2. To help manage work
 
 | Point | Description|
 |-------|------------|
-| 2| A PR whose main file more than 2 data structures|
+| 2| A PR whose main file more than 2 pairs of data structures|
 | 1| A PR whose main file has 2 data structures or 2nd revision of 2 point PR|
 |0.5| A 2nd revision of a 1 point PR or 3rd revision of 2 point PR or Small abstract type PR|
-|0.25| A 3rd Revision of a 1 point PR or 4th revision of 2 point PR|
 
 Beyond the first increment each subsequent increment will focus on implementing all similar techniques at once to make the review process more consistent and efficient. The goal of these implementations, should result in the library approximately subsuming most of the core functionality of version 0.1 by version 0.2.2.
 
