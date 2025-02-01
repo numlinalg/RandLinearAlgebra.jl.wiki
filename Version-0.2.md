@@ -21,15 +21,15 @@ The first incrementation of version 0.2.1 will be made when we have built the ba
 |----|---------------|-------------|
 |Feb 3| 1. Abstract Types <br> 2. Design Description| None|
 |Feb 10| 1. Sparse Sign Compressor| 1. Compressors (.5) <br> 2. Approximators (.5) <br> 3. Solvers (.5) <br> 4. RLinearAlgebra (.5) |
-|Feb 17| 1. Basic Logger <br> 2. Revisions | 1. SubSolvers (.5) <br> 2. Loggers (.5) <br> 3. SparseSign (2)|
-|Feb 24| 1. LQSubSolver <br> 2. Revisions | 1. SpareSign (1) <br> 2. BasicLogger (1)|
-|Mar 3| 1. KaczmarzSolver <br> 2. Revisions | 1. SparseSign (.5) <br> 2. BasicLogger (.5) <br> 3. LQSubSolver (1)|
-|Mar 10| 1. QRSubSolver <br> 2. GaussianCompressor <br> 3. Revisions| 1. KaczmarzSolver (2) <br> 2. LQSubSolver (1) |
+|Feb 17| 1. Basic Logger | 1. SubSolvers (.5) <br> 2. Loggers (.5) <br> 3. SparseSign (2)|
+|Feb 24| 1. LQSubSolver  | 1. SpareSign (1) <br> 2. BasicLogger (1)|
+|Mar 3| 1. KaczmarzSolver  | 1. SparseSign (.5) <br> 2. BasicLogger (.5) <br> 3. LQSubSolver (1)|
+|Mar 10| 1. QRSubSolver <br> 2. GaussianCompressor | 1. KaczmarzSolver (2) <br> 2. LQSubSolver (1) |
 |Mar 17| 1. CoordinateDescentSolver <br> 2. RangeFinder | 1. KaczmarzSolver (1) <br> 2. QRSubSolver (1) <br> 3. GaussianCompresssor (1)<br> 4. LQSubSolver (.5)|
-| Mar 24| 1. MALogger <br> 2. Revisions| 1. KaczmarzSolver (.5) <br> 2. QRSubSolver (.5) <br> 3. GaussianCompresssor (.5) <br> 4. CoordinateDescentSolver (2) <br> 5. RangeFinder (2) |
-|Mar 31| 1. RandomizedSVD <br> 2. Revisions| 1. CoordinateDescentSolver (1) <br> 2. RangeFinder (1) <br> 3. MALogger (1) <br> |
-|April 7| 1. Revisions| 1. RandomizedSVD (1) <br> 2. CoordinateDescentSolver(.5) <br> 3. RangeFinder (.5) <br> 4. MALogger (.5)|
-|April 14| 1. Revisions | 1. RandomizedSVD (.5)|
+| Mar 24| 1. MALogger | 1. KaczmarzSolver (.5) <br> 2. QRSubSolver (.5) <br> 3. GaussianCompresssor (.5) <br> 4. CoordinateDescentSolver (2) <br> 5. RangeFinder (2) |
+|Mar 31| 1. RandomizedSVD | 1. CoordinateDescentSolver (1) <br> 2. RangeFinder (1) <br> 3. MALogger (1) <br> |
+|April 7| Revisions| 1. RandomizedSVD (1) <br> 2. CoordinateDescentSolver(.5) <br> 3. RangeFinder (.5) <br> 4. MALogger (.5)|
+|April 14| Revisions | 1. RandomizedSVD (.5)|
 
 
 **Version 0.2.1 Completed by April 21nd**
@@ -81,6 +81,7 @@ In version 0.2.3, we will fill out the CUR techniques in the approximators. This
 |July 20| 1. Osinsky selection| 1. IterativeCUR structure (1) <br>  2. Sketch and Pivot LU (1) <br> 3. Sketch and Pivot QR (1)|
 |July 27| Revisions| 1. IterativeCUR structure (.5) <br>  2. Sketch and Pivot LU (.5) <br> 3. Sketch and Pivot QR (.5)|
 |August 4| Revisions| Week to catch up|
+
 **Version 0.2.3 Completed by August 4th**
 
 ## Version 0.2.4
@@ -119,47 +120,20 @@ With the completion of the version 0.2.1, we will have implementations of the ro
 5. Balabanov and Grigori Randomized Krylov
 6. Nakatsukasa and Tropp Randomized GMRES
 
-- Week of Jun 22nd:
-  - PRs to be reviewed (2):
-    - Iterative Hessian Sketch (1)
-    - Sketch and Solve (1)
+|Week|Tasks completed| PRs Reviewed|
+|----|---------------|-------------|
+|Sep 22| 1. Iterative Hessian Sketch | None|
+|Sep 29| 1. Preconditioned Krylov | 1. IHHS (2)|
+|Oct 6| 1. FOSSILS | 1. IHHS (1) <br> 2. Preconditioned Krylov (2)|
+|Oct 13| 1. Sketch and Solve|  1. IHHS (.5) <br> 2. Preconditioned Krylov (1) <br> 3. Fossils (2)|
+|Oct 20| 1. Balabanov and Grigori| 1. Preconditioned Krylov (.5) <br> 2. FOSSILS (1) <br> 3. Sketch and Solve (2)|
+|Oct 27| 1. Nakatsukasa and Tropp|  1. FOSSILS (.5) <br> 2. Sketch and Solve (1) <br> 3. Balabanov (2)|
+|Nov 3| Revisions| 1. Sketch and Solve (.5) <br> 2. Balabanov (1) <br> 3. Nakasukasa (2)|
+|Nov 10| Revisions| 1. Balabanov (.5) <br> Nakatsukasa (1)|
+|Nov 17| Revisions | 1. Nakatsukasa (.5)|
+|Nov 24| Revisions| Extra Week for revisions|
 
-- Week of Jun 29th:
-  - PRs to be reviewed (2):
-    - Iterative Hessian Sketch (.5)
-    - Sketch and Solve (.5)
-    - Fossils (1)
-
-- Week of Jul 6th:
-  - PRs to be reviewed (3):
-    - Iterative Hessian Sketch (.25)
-    - Sketch and Solve (.25)
-    - Fossils (.5)
-    - Preconditioned Krylov (2)
-
-- Week of Jul 13th:
-  - PRs to be reviewed (2.25):
-    - Fossils (.25)
-    - Preconditioned Krylov (1)
-    - B and G Krylov (1)
-    
-- Week of Jul 20th:
-  - PRs to be reviewed (2):
-    - Preconditioned Krylov (.5)
-    - B and G Krylov (.5)
-    - J and N Krylov (1)
-
-- Week of Jul 27th:
-  - PRs to be reviewed (1):
-    - Preconditioned Krylov (.25)
-    - B and G Krylov (.25)
-    - J and N Krylov (.5)
-
-- Week of Aug 3rd:
-  - PRs to be reviewed (.25):
-    - J and N Krylov (.25)
-
-**Version 0.2.5 Completed by August 10th**
+**Version 0.2.5 Completed by November 24th**
 
 ## Version 0.2.6
 The final main set of implementations for version 0.2.6 will be the Nystrom approximations. The techniques that need to be implemented for this portion include RPCholesky, as well as others, but more research needs to be done to make a final determination of the overall techniques. The implementation design should be similar to that of the CUR techniques in version 0.2.3.
@@ -167,31 +141,12 @@ The final main set of implementations for version 0.2.6 will be the Nystrom appr
 ### Approximators
 1. RPCholesky
 2. Uniform Column Selection
-3. Nystrom Outer Method
+|Week|Tasks completed| PRs Reviewed|
+|----|---------------|-------------|
+|Dec 1| 1.Nystrom Structure| None|
+|Dec 8| 1. RPCholesky| 1. Nystrom (2)|
+|Dec 15| 1. Uniform Column Selection| 1. Nystrom (1) <br> 2. RPCholesky (1)|
+|Dec 22| Revisions| 1. Nystrom (.5) <br> 2. RPCholesky (.5) <br> 3. Uniform Selection (1)|
+|Dec 29| Revisions| 1. Uniform Selection (.5)|
 
-- Week of Jul 27th:
-  - PRs to be reviewed (2):
-    - Nystrom Outer Method (2)
-
-- Week of Aug 3rd:
-  - PRs to be reviewed (2):
-    - Nystrom Outer Method (1)
-    - RPCholesky (1)
-
-- Week of Aug 10th:
-  - PRs to be reviewed (2):
-    - Nystrom Outer Method (.5)
-    - RPCholesky (.5)
-    - Uniform Selection (1)
-
-- Week of Aug 17th:
-  - PRs to be reviewed (1):
-    - Nystrom Outer Method (.25)
-    - RPCholesky (.25)
-    - Uniform Selection (.5)
-
-- Week of Aug 24th:
-  - PRs to be reviewed (.25):
-    - Uniform Selection (.25)
-
-**Version 0.2.6 Completed by August 31st**
+**Version 0.2.6 Completed by December 29th**
