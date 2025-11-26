@@ -5,70 +5,64 @@ Version 0.2 established the main structure of stochastic linear algebra methods.
 ## Usage case
 If you previously modified any ingredient settings by accessing fields directly, you must update your code to use the `getter` and `setter` methods.
 
-<span style="color: red">Version 0.2 (Not recommended):</span>**Version 0.2 (Not recommended):**
+${\color{red}\text{Version 0.2 (Not recommended):}}$
 ```julia
 s = SparseSign()
 # Direct access
-val = s.nnz      
-s.nnz = 5
+val = s.nnz       # Get the number of non-zeros
+s.nnz = 5         # Set the number of non-zeros to five
 ```
-**Version 0.3 (Recommended):**
+${\color{green}\text{Version 0.3 (Recommended):}}$
 ```julia
 s = SparseSign()
 # Use getters to read values
-val = get_nnz(s) 
-# Use setters to modify values (now includes safety checks)
-set_nnz!(s, 5)
+val = get_nnz(s)  # Get the number of non-zeros
+# Use setters to modify values
+set_nnz!(s, 5)    # Set the number of non-zeros to five
 ```
 
 ## Motivation
 
-In version 0.2, if users want to set any configurations of the ingredients after building, they need to directly get access to the corresponding fields of the mutable structures. That operation is unstable in the sense that any breaking changes can bring some errors to the correct running codes they have before. For example, imagine in Version 0.4, we decide to store sparsity density instead of the number of nonzeros in the sparse sign compressor method for algorithmic reasons. Our new `SparseSign` struct is written as
+In Version 0.2, users needed to access mutable structures' fields directly to configure ingredients after instantiation. This approach is brittle: it exposes internal implementation details, meaning that any future refactoring of the structs could break user code. For example, imagine a hypothetical scenario in Version 0.4 where we decide to store sparsity density instead of the explicit count of non-zeros (nnz) in `SparseSign` for algorithmic reasons. The struct would change from this:
 ```julia
+# Old version
 mutable struct SparseSign <: Compressor
-    cardinality::Cardinality
-    compression_dim::Int64
-    density::Float64  # Density of number of non-zeros.
-    type::Type{<:Number}
-end
-```
-rather than 
-```julia
-mutable struct SparseSign <: Compressor
-    cardinality::Cardinality
-    compression_dim::Int64
+    # ...
     nnz::Int64        # Number of non-zeros.
-    type::Type{<:Number}
+    # ...
 end
 ```
-Then, the following user codes will brought error:
+To this:
+```julia
+# Hypothetical new version
+mutable struct SparseSign <: Compressor
+    # ...
+    density::Float64  # Density of number of non-zeros.
+    # ...
+end
+```
+If users rely on direct field access, the following code would crash in Version 0.4:
 ```julia
 # User code:
 s = SparseSign()
 x = s.nnz  # ERROR: Field `nnz` no longer exists!
 s.nnz = 5  # ERROR: Field `nnz` no longer exists!
 ```
-
-Therefore, following the [style guide](https://docs.julialang.org/en/v1/manual/style-guide/#Prefer-exported-methods-over-direct-field-access) of Julia, we introduce `getter`s and `setter`s to maintain the interface robust for the users. Now, the same internal field changes implementations for the users are the same, but need one more modification:
+To prevent this, following the [Julia Style Guide](https://docs.julialang.org/en/v1/manual/style-guide/#Prefer-exported-methods-over-direct-field-access),
+we introduce `getter` and `setter` methods in Version 0.3. This abstraction layer keeps the user interface robust. Even if the internal fields change in the future, we can adapt the implementation without breaking user code. For example, we can adapt the implementation in Version 0.4 with:
 ```julia
+# Hypothetical internal implementation
 get_nnz(s::SparseSign) = round(Int, s.density * s.compression_dim)
 
-function set_nnz!(s::SparseSign, k::Int)
+function set_nnz!(s::SparseSign, k::Int64)
     s.density = k / s.compression_dim
     return s
 end
 ```
-And the users should use the following codes to modify the configurations:
-```julia
-s = SparseSign()
-x = get_nnz(s)
-set_nnz!(s, 5)
-```
-where the users' code will not return errors after the developers changing the code.
-
+By adopting this pattern now, user code remains stable regardless of how the internal storage evolves.
 
 ## Implementation
-We need to broadcast `getter`s and `setter`s as the helper functions for every ingredient. Use `SparseSign` as an example.
+We have exposed `getter` and `setter` helper functions for every ingredient. Below is the implementation for `SparseSign` as an example. Note that `setter` now includes validation logic to ensure the object remains in a valid state.
 ```julia
 # Getters
 get_compression_dim(s::SparseSign) = s.compression_dim
