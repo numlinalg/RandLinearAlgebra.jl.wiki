@@ -1,7 +1,25 @@
-Version 0.2 already includes the main structure of stochastic linear algebra methods; version 0.3 focuses on enhancing and stabilizing the API performance. One breaking change is the implementation of new API methods, which introduce `getter`s and `setter`s to let users manipulate the configurations more easily, straightforwardly, and stably. 
+Version 0.2 established the main structure of stochastic linear algebra methods. Version 0.3 focuses on enhancing the library's stability and performance.
+
+:exclamation: Breaking Change: This version introduces a new API paradigm for configuration. We have transitioned from direct field access to explicit `getter` and `setter` methods. This allows users to manipulate configurations more safely, straightforwardly, and robustly.
 
 ## Usage case
+If you previously modified any ingredient settings by accessing fields directly, you must update your code to use the `getter` and `setter` methods.
 
+<span style="color: red">Version 0.2 (Not recommended):</span>**Version 0.2 (Not recommended):**
+```julia
+s = SparseSign()
+# Direct access
+val = s.nnz      
+s.nnz = 5
+```
+**Version 0.3 (Recommended):**
+```julia
+s = SparseSign()
+# Use getters to read values
+val = get_nnz(s) 
+# Use setters to modify values (now includes safety checks)
+set_nnz!(s, 5)
+```
 
 ## Motivation
 
