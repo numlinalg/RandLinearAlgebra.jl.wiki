@@ -7,7 +7,6 @@ This version mainly includes the implementation of new API methods, which introd
 We need to broadcast `getter`s and `setter`s as the helper functions for every ingredient. Use `SparseSign` as an example.
 ```julia
 # Getters
-
 get_compression_dim(s::SparseSign) = s.compression_dim
 get_nnz(s::SparseSign) = s.nnz
 get_cardinality(s::SparseSign) = s.cardinality
