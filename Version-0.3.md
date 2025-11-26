@@ -1,7 +1,4 @@
-Version 0.2 already includes the main structure of stochastic linear algebra methods; version 0.3 focuses on enhancing and stabilizing the API performance.
-
-# Version 0.3.1
-This version mainly includes the implementation of new API methods, which introduce `getter`s and `setter`s to let users manipulate the configurations more easily, straightforwardly, and stably. 
+Version 0.2 already includes the main structure of stochastic linear algebra methods; version 0.3 focuses on enhancing and stabilizing the API performance. One breaking change is the implementation of new API methods, which introduce `getter`s and `setter`s to let users manipulate the configurations more easily, straightforwardly, and stably. 
 
 ## Implementation
 We need to broadcast `getter`s and `setter`s as the helper functions for every ingredient. Use `SparseSign` as an example.
