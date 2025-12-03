@@ -1,0 +1,1 @@
+For iterative hessian Sketch we should modify the current implementation to allow for different subsolvivng routines. These routines would mainly be different variations of randomized cholesky.
